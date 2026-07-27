@@ -1,0 +1,51 @@
+job_id,title,company,location,salary_min,salary_max,description,skill_sql,skill_python,skill_power_bi,skill_tableau,skill_excel,skill_r,skill_machine_learning
+JOB_1001,Analytics Engineer,FinData Inc,Hyderabad,300000,500000,"Looking for someone with strong Python, SQL, and Tableau knowledge for data analysis.",1,1,0,1,0,1,0
+JOB_1002,Business Data Analyst,MarketInsights,Hyderabad,400000,700000,"Entry-level position. Required skills: Advanced Excel, SQL queries, Power BI.",1,0,1,0,1,1,0
+JOB_1003,Business Data Analyst,Global Retail,Bengaluru,800000,1300000,"Data Analyst wanted. Must know SQL, Excel, and Tableau. Experience with Python is a plus.",1,1,0,1,1,1,0
+JOB_1004,Analytics Engineer,TechCorp,Delhi NCR,700000,900000,"Looking for a Data Analyst skilled in SQL, Python, and Power BI for dashboard reporting.",1,1,1,0,0,1,0
+JOB_1005,Data Analyst,Analytics Solutions,Pune,600000,1100000,"Looking for someone with strong Python, SQL, and Tableau knowledge for data analysis.",1,1,0,1,0,1,0
+JOB_1006,Data Analyst,FinData Inc,Pune,800000,1300000,"Join our team as a Data Analyst. Skills needed: Python, Machine Learning, SQL, and Power BI.",1,1,1,0,0,1,1
+JOB_1007,Business Data Analyst,TechCorp,Pune,500000,1000000,"Entry-level position. Required skills: Advanced Excel, SQL queries, Power BI.",1,0,1,0,1,1,0
+JOB_1008,Data Analyst,TechCorp,Hyderabad,300000,700000,"Join our team as a Data Analyst. Skills needed: Python, Machine Learning, SQL, and Power BI.",1,1,1,0,0,1,1
+JOB_1009,Data Analyst - SQL & Power BI,FinData Inc,Remote,400000,600000,"Data Analyst wanted. Must know SQL, Excel, and Tableau. Experience with Python is a plus.",1,1,0,1,1,1,0
+JOB_1010,Data Analyst,Analytics Solutions,Hyderabad,400000,600000,"Looking for a Data Analyst skilled in SQL, Python, and Power BI for dashboard reporting.",1,1,1,0,0,1,0
+JOB_1011,Junior Data Analyst,FinData Inc,Bengaluru,300000,700000,"Entry-level position. Required skills: Advanced Excel, SQL queries, Power BI.",1,0,1,0,1,1,0
+JOB_1012,Data Reporting Analyst,TechCorp,Remote,800000,1200000,"Entry-level position. Required skills: Advanced Excel, SQL queries, Power BI.",1,0,1,0,1,1,0
+JOB_1013,Entry Level Data Analyst,Global Retail,Bengaluru,800000,1100000,"Looking for a Data Analyst skilled in SQL, Python, and Power BI for dashboard reporting.",1,1,1,0,0,1,0
+JOB_1014,Business Data Analyst,Analytics Solutions,Mumbai,400000,900000,Responsibilities include building Power BI reports and querying SQL databases.,1,0,1,0,0,1,0
+JOB_1015,Data Analyst - SQL & Power BI,TechCorp,Remote,300000,500000,"Data Analyst wanted. Must know SQL, Excel, and Tableau. Experience with Python is a plus.",1,1,0,1,1,1,0
+JOB_1016,Business Data Analyst,FinData Inc,Mumbai,800000,1000000,"Seeking a Data Analyst proficient in SQL, Excel, and R. Remote work available.",1,0,0,0,1,1,0
+JOB_1017,Data Analyst,TechCorp,Bengaluru,300000,500000,"Looking for a Data Analyst skilled in SQL, Python, and Power BI for dashboard reporting.",1,1,1,0,0,1,0
+JOB_1018,Entry Level Data Analyst,FinData Inc,Hyderabad,300000,500000,"Seeking a Data Analyst proficient in SQL, Excel, and R. Remote work available.",1,0,0,0,1,1,0
+JOB_1019,Entry Level Data Analyst,HealthTech Systems,Pune,400000,800000,"Looking for someone with strong Python, SQL, and Tableau knowledge for data analysis.",1,1,0,1,0,1,0
+JOB_1020,Analytics Engineer,FinData Inc,Mumbai,600000,900000,"Data Analyst wanted. Must know SQL, Excel, and Tableau. Experience with Python is a plus.",1,1,0,1,1,1,0
+JOB_1021,Entry Level Data Analyst,Analytics Solutions,Delhi NCR,600000,800000,"Looking for someone with strong Python, SQL, and Tableau knowledge for data analysis.",1,1,0,1,0,1,0
+JOB_1022,Business Data Analyst,FinData Inc,Hyderabad,600000,1100000,"Join our team as a Data Analyst. Skills needed: Python, Machine Learning, SQL, and Power BI.",1,1,1,0,0,1,1
+JOB_1023,Entry Level Data Analyst,Global Retail,Pune,300000,800000,"Seeking a Data Analyst proficient in SQL, Excel, and R. Remote work available.",1,0,0,0,1,1,0
+JOB_1024,Analytics Engineer,HealthTech Systems,Hyderabad,700000,1000000,Responsibilities include building Power BI reports and querying SQL databases.,1,0,1,0,0,1,0
+JOB_1025,Data Reporting Analyst,MarketInsights,Bengaluru,400000,700000,"Entry-level position. Required skills: Advanced Excel, SQL queries, Power BI.",1,0,1,0,1,1,0
+JOB_1026,Junior Data Analyst,TechCorp,Pune,500000,700000,"Join our team as a Data Analyst. Skills needed: Python, Machine Learning, SQL, and Power BI.",1,1,1,0,0,1,1
+JOB_1027,Data Reporting Analyst,Analytics Solutions,Remote,400000,800000,"Looking for someone with strong Python, SQL, and Tableau knowledge for data analysis.",1,1,0,1,0,1,0
+JOB_1028,Data Analyst,MarketInsights,Hyderabad,500000,900000,"Join our team as a Data Analyst. Skills needed: Python, Machine Learning, SQL, and Power BI.",1,1,1,0,0,1,1
+JOB_1029,Analytics Engineer,FinData Inc,Hyderabad,700000,1200000,"Data Analyst wanted. Must know SQL, Excel, and Tableau. Experience with Python is a plus.",1,1,0,1,1,1,0
+JOB_1030,Business Data Analyst,HealthTech Systems,Hyderabad,700000,1000000,"Entry-level position. Required skills: Advanced Excel, SQL queries, Power BI.",1,0,1,0,1,1,0
+JOB_1031,Data Analyst,Innovate Cloud,Remote,700000,900000,"Entry-level position. Required skills: Advanced Excel, SQL queries, Power BI.",1,0,1,0,1,1,0
+JOB_1032,Data Reporting Analyst,Analytics Solutions,Hyderabad,500000,900000,"Data Analyst wanted. Must know SQL, Excel, and Tableau. Experience with Python is a plus.",1,1,0,1,1,1,0
+JOB_1033,Data Analyst,MarketInsights,Mumbai,600000,800000,"Looking for someone with strong Python, SQL, and Tableau knowledge for data analysis.",1,1,0,1,0,1,0
+JOB_1034,Junior Data Analyst,MarketInsights,Remote,600000,1000000,"Join our team as a Data Analyst. Skills needed: Python, Machine Learning, SQL, and Power BI.",1,1,1,0,0,1,1
+JOB_1035,Data Analyst,Global Retail,Delhi NCR,600000,1100000,"Data Analyst wanted. Must know SQL, Excel, and Tableau. Experience with Python is a plus.",1,1,0,1,1,1,0
+JOB_1036,Business Data Analyst,Global Retail,Remote,300000,700000,"Looking for a Data Analyst skilled in SQL, Python, and Power BI for dashboard reporting.",1,1,1,0,0,1,0
+JOB_1037,Entry Level Data Analyst,Innovate Cloud,Bengaluru,400000,900000,"Join our team as a Data Analyst. Skills needed: Python, Machine Learning, SQL, and Power BI.",1,1,1,0,0,1,1
+JOB_1038,Data Reporting Analyst,MarketInsights,Bengaluru,700000,900000,"Join our team as a Data Analyst. Skills needed: Python, Machine Learning, SQL, and Power BI.",1,1,1,0,0,1,1
+JOB_1039,Data Reporting Analyst,Innovate Cloud,Remote,700000,1100000,"Looking for someone with strong Python, SQL, and Tableau knowledge for data analysis.",1,1,0,1,0,1,0
+JOB_1040,Junior Data Analyst,TechCorp,Delhi NCR,500000,800000,"Looking for a Data Analyst skilled in SQL, Python, and Power BI for dashboard reporting.",1,1,1,0,0,1,0
+JOB_1041,Data Analyst,Innovate Cloud,Bengaluru,400000,700000,Responsibilities include building Power BI reports and querying SQL databases.,1,0,1,0,0,1,0
+JOB_1042,Entry Level Data Analyst,Innovate Cloud,Pune,400000,600000,"Seeking a Data Analyst proficient in SQL, Excel, and R. Remote work available.",1,0,0,0,1,1,0
+JOB_1043,Analytics Engineer,Global Retail,Pune,700000,1100000,"Entry-level position. Required skills: Advanced Excel, SQL queries, Power BI.",1,0,1,0,1,1,0
+JOB_1044,Data Analyst,FinData Inc,Pune,300000,800000,"Seeking a Data Analyst proficient in SQL, Excel, and R. Remote work available.",1,0,0,0,1,1,0
+JOB_1045,Data Reporting Analyst,FinData Inc,Pune,600000,1100000,"Looking for a Data Analyst skilled in SQL, Python, and Power BI for dashboard reporting.",1,1,1,0,0,1,0
+JOB_1046,Data Reporting Analyst,TechCorp,Pune,600000,900000,"Looking for someone with strong Python, SQL, and Tableau knowledge for data analysis.",1,1,0,1,0,1,0
+JOB_1047,Entry Level Data Analyst,FinData Inc,Mumbai,600000,1000000,"Looking for a Data Analyst skilled in SQL, Python, and Power BI for dashboard reporting.",1,1,1,0,0,1,0
+JOB_1048,Analytics Engineer,Innovate Cloud,Pune,700000,1200000,Responsibilities include building Power BI reports and querying SQL databases.,1,0,1,0,0,1,0
+JOB_1049,Data Analyst - SQL & Power BI,Innovate Cloud,Bengaluru,400000,600000,"Seeking a Data Analyst proficient in SQL, Excel, and R. Remote work available.",1,0,0,0,1,1,0
+JOB_1050,Analytics Engineer,Analytics Solutions,Remote,300000,500000,"Join our team as a Data Analyst. Skills needed: Python, Machine Learning, SQL, and Power BI.",1,1,1,0,0,1,1
